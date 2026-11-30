@@ -265,7 +265,7 @@ export const portfolioItems: PortfolioItem[] = [
   {
     title: 'Dopivatel',
     description:
-      'A pub-conquest game for groups of friends: check in drinks at pubs (alcohol-free ones count too; small beers and shots count as half or less, at most ten per person per pub per evening) and your team conquers pubs and whole cadastral territories on a map of Czechia. Pubs come from OpenStreetMap, taps from Zapfkompass. An in-app LLM assistant answers @bot mentions in the chat and triages player feedback, with a small yes/no classifier deciding when to reply, rate-limited. Web, iPhone app on the App Store, Android app in beta on Google Play.',
+      'A pub-conquest game for groups of friends: check in drinks and your team paints pubs and whole territories of Czechia in its colour. An in-app LLM answers @bot in the chat and sorts player feedback. Web, iPhone app, Android in beta.',
     url: 'https://dopivatel.cz',
     image: porfolioImage17,
   },
