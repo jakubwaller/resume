@@ -14,11 +14,11 @@ import MastodonIcon from '../components/Icon/MastodonIcon';
 import StackOverflowIcon from '../components/Icon/StackOverflowIcon';
 import heroImage from '../images/header.png';
 import porfolioImage3 from '../images/portfolio/portfolio-3.gif';
-import porfolioImage4 from '../images/portfolio/portfolio-4.gif';
 import porfolioImage12 from '../images/portfolio/portfolio-12.gif';
 import porfolioImage14 from '../images/portfolio/portfolio-14.gif';
 import porfolioImage15 from '../images/portfolio/portfolio-15.gif';
 import porfolioImage16 from '../images/portfolio/portfolio-16.gif';
+import porfolioImage17 from '../images/portfolio/portfolio-17.gif';
 import profilepic from '../images/profilepic.jpg';
 import {
   About,
@@ -251,9 +251,23 @@ export const portfolioItems: PortfolioItem[] = [
   {
     title: 'PapaMap',
     description:
-      'A map of over 26,000 places across 49 countries (44 in Europe, plus Australia, Canada, Japan, New Zealand and the US) with a baby changing table, colored by whether a dad can actually reach it: green means an accessible room, red means women’s room only, grey means nobody has recorded which room yet. Grey pins can be answered right in the popup — sign in with OpenStreetMap and it writes the edit for you — or deep-link to MapComplete for a fuller edit. 32 languages, rebuilt nightly from OSM on a self-hosted VPS.',
+      'Dads rarely know whether they can get to a baby changing table, so this free map shows it: over 26,000 places across 49 countries, green for an accessible room, red for women’s room only, grey for not recorded yet. Grey pins can be answered right in the popup by signing in with OpenStreetMap, and the answer goes back to the open map for everyone. 32 languages, rebuilt nightly from OSM on a self-hosted VPS. iOS and Android apps, live on the App Store and Google Play.',
     url: 'https://papamap.de',
     image: porfolioImage12,
+  },
+  {
+    title: 'Bürgerwecker',
+    description:
+      'Public appointments are hard to get, so this free service watches the booking sites of 31 German cities (Bürgerbüro, KFZ-Zulassung and more) and tells you the moment a matching slot opens up. Self-hosted on a small VPS with Flask, a Python poller and Docker Compose — no accounts, no tracking, no ads. Also an iOS and Android app with push alerts, live on the App Store and Google Play.',
+    url: 'https://buergerwecker.de',
+    image: porfolioImage3,
+  },
+  {
+    title: 'Dopivatel',
+    description:
+      'A pub-conquest game for groups of friends: check in drinks and your team paints pubs and whole territories in its colour, from Czechia to Germany, Austria and beyond. An in-app LLM answers @bot in the chat and sorts player feedback. Web, iPhone app, Android in beta.',
+    url: 'https://dopivatel.cz',
+    image: porfolioImage17,
   },
   {
     title: 'Bundesschnitt',
@@ -261,13 +275,6 @@ export const portfolioItems: PortfolioItem[] = [
       'Germany in maps and numbers, district by district: all 400 districts compared with the national average — the Bundesschnitt — on nine indicators from the official statistics, with the source under every value. District profiles, rankings with CSV downloads, a Europe comparison and a weekly page of new figures, also posted as chart cards and short videos on Instagram, Facebook and Bluesky. German and English, a static site on a self-hosted VPS, no tracking.',
     url: 'https://bundesschnitt.de',
     image: porfolioImage16,
-  },
-  {
-    title: 'Bürgerwecker',
-    description:
-      'A free email service that watches appointment booking sites in 30 German cities (Bürgerbüro, Ausländerbehörde, KFZ-Zulassung and more) and notifies you the moment a matching slot opens up. Self-hosted on a small VPS with Flask, a Python poller and Docker Compose — no accounts, no tracking, no ads.',
-    url: 'https://buergerwecker.de',
-    image: porfolioImage3,
   },
   {
     title: 'Zapfkompass',
@@ -282,13 +289,6 @@ export const portfolioItems: PortfolioItem[] = [
       'Ask what-if of your own ride data. A local command-line tool that reads Garmin FIT files, estimates power from speed, gradient and air density, corrects every ride for the wind you actually rode through, and answers two questions without a power meter: what would make you faster, and are you actually getting fitter. Within-ride A/B tests compare equipment or riding position with honest error bars. No server, no account, no telemetry.',
     url: 'https://wattif.jakubwaller.eu',
     image: porfolioImage15,
-  },
-  {
-    title: 'Probable Futures Bot',
-    description:
-      'Probable Futures Bot is a Telegram Bot that is connected to the Probable Futures API and sends Probable Future scenarios for either an address or a location.',
-    url: 'https://github.com/jakubwaller/probable-futures-bot',
-    image: porfolioImage4,
   },
 ];
 

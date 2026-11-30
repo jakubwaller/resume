@@ -17,13 +17,11 @@ const Portfolio: FC = memo(() => {
           Portfolio
         </span>
         <h2 className="text-balance font-sans text-3xl font-semibold tracking-tight text-white sm:text-4xl">
-          Side projects<span className="font-display italic text-brand-400"> &amp; </span>tinkering.
+          Things I build and run.
         </h2>
         <p className="max-w-xl text-sm text-ink-400">
-          A small collection of maps, bots and weekend builds — mostly Python, mostly for fun.
-        </p>
-        <p className="max-w-xl text-xs text-ink-500">
-          I do use AI to help me with coding and drafting texts. Everything goes through my human eyes though.
+          Free apps for causes I care about, and games for friends. I write the specs and check every change, AI agents
+          write the code, and it all runs on my own server.
         </p>
       </div>
 
