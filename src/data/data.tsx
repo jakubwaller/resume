@@ -252,14 +252,14 @@ export const portfolioItems: PortfolioItem[] = [
   {
     title: 'PapaMap',
     description:
-      'A map of over 26,000 places across 49 countries with a baby changing table, colored by whether a dad can actually reach it: green means an accessible room, red means women’s room only, grey means nobody has recorded which room yet. Grey pins can be answered right in the popup — sign in with OpenStreetMap and it writes the edit for you — or deep-link to MapComplete for a fuller edit. 32 languages, rebuilt nightly from OSM on a self-hosted VPS. iOS and Android apps, live on the App Store and Google Play.',
+      'Dads rarely know whether they can get to a baby changing table, so this free map shows it: over 26,000 places across 49 countries, green for an accessible room, red for women’s room only, grey for not recorded yet. Grey pins can be answered right in the popup by signing in with OpenStreetMap, and the answer goes back to the open map for everyone. 32 languages, rebuilt nightly from OSM on a self-hosted VPS. iOS and Android apps, live on the App Store and Google Play.',
     url: 'https://papamap.de',
     image: porfolioImage12,
   },
   {
     title: 'Bürgerwecker',
     description:
-      'A free email service that watches appointment booking sites in 30 German cities (Bürgerbüro, Ausländerbehörde, KFZ-Zulassung and more) and notifies you the moment a matching slot opens up. Self-hosted on a small VPS with Flask, a Python poller and Docker Compose — no accounts, no tracking, no ads. Also an iOS and Android app with push alerts, live on the App Store and Google Play.',
+      'Public appointments are hard to get, so this free service watches the booking sites of 31 German cities (Bürgerbüro, KFZ-Zulassung and more) and tells you the moment a matching slot opens up. Self-hosted on a small VPS with Flask, a Python poller and Docker Compose — no accounts, no tracking, no ads. Also an iOS and Android app with push alerts, live on the App Store and Google Play.',
     url: 'https://buergerwecker.de',
     image: porfolioImage3,
   },
