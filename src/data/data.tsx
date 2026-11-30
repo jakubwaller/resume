@@ -14,7 +14,6 @@ import MastodonIcon from '../components/Icon/MastodonIcon';
 import StackOverflowIcon from '../components/Icon/StackOverflowIcon';
 import heroImage from '../images/header.png';
 import porfolioImage3 from '../images/portfolio/portfolio-3.gif';
-import porfolioImage4 from '../images/portfolio/portfolio-4.gif';
 import porfolioImage12 from '../images/portfolio/portfolio-12.gif';
 import porfolioImage14 from '../images/portfolio/portfolio-14.gif';
 import porfolioImage15 from '../images/portfolio/portfolio-15.gif';
@@ -290,13 +289,6 @@ export const portfolioItems: PortfolioItem[] = [
       'Ask what-if of your own ride data. A local command-line tool that reads Garmin FIT files, estimates power from speed, gradient and air density, corrects every ride for the wind you actually rode through, and answers two questions without a power meter: what would make you faster, and are you actually getting fitter. Within-ride A/B tests compare equipment or riding position with honest error bars. No server, no account, no telemetry.',
     url: 'https://wattif.jakubwaller.eu',
     image: porfolioImage15,
-  },
-  {
-    title: 'Probable Futures Bot',
-    description:
-      'Probable Futures Bot is a Telegram Bot that is connected to the Probable Futures API and sends Probable Future scenarios for either an address or a location.',
-    url: 'https://github.com/jakubwaller/probable-futures-bot',
-    image: porfolioImage4,
   },
 ];
 
