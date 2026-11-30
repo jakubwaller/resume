@@ -19,6 +19,7 @@ import porfolioImage12 from '../images/portfolio/portfolio-12.gif';
 import porfolioImage14 from '../images/portfolio/portfolio-14.gif';
 import porfolioImage15 from '../images/portfolio/portfolio-15.gif';
 import porfolioImage16 from '../images/portfolio/portfolio-16.gif';
+import porfolioImage17 from '../images/portfolio/portfolio-17.gif';
 import profilepic from '../images/profilepic.jpg';
 import {
   About,
@@ -254,6 +255,13 @@ export const portfolioItems: PortfolioItem[] = [
       'A map of over 26,000 places across 49 countries (44 in Europe, plus Australia, Canada, Japan, New Zealand and the US) with a baby changing table, colored by whether a dad can actually reach it: green means an accessible room, red means women’s room only, grey means nobody has recorded which room yet. Grey pins can be answered right in the popup — sign in with OpenStreetMap and it writes the edit for you — or deep-link to MapComplete for a fuller edit. 32 languages, rebuilt nightly from OSM on a self-hosted VPS.',
     url: 'https://papamap.de',
     image: porfolioImage12,
+  },
+  {
+    title: 'Dopivatel',
+    description:
+      'A pub-conquest game for groups of friends: teams check in drinks at pubs (alcohol-free ones count too, capped at six per player per evening) and conquer pubs and whole cadastral territories on a map of Czechia. Pubs come from OpenStreetMap, taps from Zapfkompass. An in-app LLM assistant answers @bot mentions in the team chat and triages player feedback, with a small yes/no classifier deciding when to reply and a rate limit keeping it quiet. Web, iOS and Android, in closed beta.',
+    url: 'https://dopivatel.cz',
+    image: porfolioImage17,
   },
   {
     title: 'Bundesschnitt',
