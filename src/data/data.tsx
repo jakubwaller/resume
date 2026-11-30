@@ -265,7 +265,7 @@ export const portfolioItems: PortfolioItem[] = [
   {
     title: 'Dopivatel',
     description:
-      'A pub-conquest game for groups of friends: check in drinks and your team paints pubs and whole territories of Czechia in its colour. An in-app LLM answers @bot in the chat and sorts player feedback. Web, iPhone app, Android in beta.',
+      'A pub-conquest game for groups of friends: check in drinks and your team paints pubs and whole territories in its colour, from Czechia to Germany, Austria and beyond. An in-app LLM answers @bot in the chat and sorts player feedback. Web, iPhone app, Android in beta.',
     url: 'https://dopivatel.cz',
     image: porfolioImage17,
   },
