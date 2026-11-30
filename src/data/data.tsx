@@ -252,14 +252,21 @@ export const portfolioItems: PortfolioItem[] = [
   {
     title: 'PapaMap',
     description:
-      'A map of over 26,000 places across 49 countries (44 in Europe, plus Australia, Canada, Japan, New Zealand and the US) with a baby changing table, colored by whether a dad can actually reach it: green means an accessible room, red means women’s room only, grey means nobody has recorded which room yet. Grey pins can be answered right in the popup — sign in with OpenStreetMap and it writes the edit for you — or deep-link to MapComplete for a fuller edit. 32 languages, rebuilt nightly from OSM on a self-hosted VPS.',
+      'A map of over 26,000 places across 49 countries with a baby changing table, colored by whether a dad can actually reach it: green means an accessible room, red means women’s room only, grey means nobody has recorded which room yet. Grey pins can be answered right in the popup — sign in with OpenStreetMap and it writes the edit for you — or deep-link to MapComplete for a fuller edit. 32 languages, rebuilt nightly from OSM on a self-hosted VPS. iOS and Android apps, live on the App Store and Google Play.',
     url: 'https://papamap.de',
     image: porfolioImage12,
   },
   {
+    title: 'Bürgerwecker',
+    description:
+      'A free email service that watches appointment booking sites in 30 German cities (Bürgerbüro, Ausländerbehörde, KFZ-Zulassung and more) and notifies you the moment a matching slot opens up. Self-hosted on a small VPS with Flask, a Python poller and Docker Compose — no accounts, no tracking, no ads. Also an iOS and Android app with push alerts, live on the App Store and Google Play.',
+    url: 'https://buergerwecker.de',
+    image: porfolioImage3,
+  },
+  {
     title: 'Dopivatel',
     description:
-      'A pub-conquest game for groups of friends: teams check in drinks at pubs (alcohol-free ones count too, capped at six per player per evening) and conquer pubs and whole cadastral territories on a map of Czechia. Pubs come from OpenStreetMap, taps from Zapfkompass. An in-app LLM assistant answers @bot mentions in the team chat and triages player feedback, with a small yes/no classifier deciding when to reply and a rate limit keeping it quiet. Web, iOS and Android, in closed beta.',
+      'A pub-conquest game for groups of friends: check in drinks at pubs (alcohol-free ones count too; small beers and shots count as half or less, at most ten per person per pub per evening) and your team conquers pubs and whole cadastral territories on a map of Czechia. Pubs come from OpenStreetMap, taps from Zapfkompass. An in-app LLM assistant answers @bot mentions in the chat and triages player feedback, with a small yes/no classifier deciding when to reply, rate-limited. Web, iPhone app on the App Store, Android app in beta on Google Play.',
     url: 'https://dopivatel.cz',
     image: porfolioImage17,
   },
@@ -269,13 +276,6 @@ export const portfolioItems: PortfolioItem[] = [
       'Germany in maps and numbers, district by district: all 400 districts compared with the national average — the Bundesschnitt — on nine indicators from the official statistics, with the source under every value. District profiles, rankings with CSV downloads, a Europe comparison and a weekly page of new figures, also posted as chart cards and short videos on Instagram, Facebook and Bluesky. German and English, a static site on a self-hosted VPS, no tracking.',
     url: 'https://bundesschnitt.de',
     image: porfolioImage16,
-  },
-  {
-    title: 'Bürgerwecker',
-    description:
-      'A free email service that watches appointment booking sites in 30 German cities (Bürgerbüro, Ausländerbehörde, KFZ-Zulassung and more) and notifies you the moment a matching slot opens up. Self-hosted on a small VPS with Flask, a Python poller and Docker Compose — no accounts, no tracking, no ads.',
-    url: 'https://buergerwecker.de',
-    image: porfolioImage3,
   },
   {
     title: 'Zapfkompass',
